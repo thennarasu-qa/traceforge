@@ -31,7 +31,7 @@ verify options
   --auth <value>       Authorization header for a test user (or TF_AUTH)
 
 Test data for masked values is read from TF_* env vars or <bug-folder>/.env.
-Docs: https://github.com/tarasu2008Guidesly/traceforge`;
+Docs: https://github.com/thennarasu-qa/traceforge`;
 
 export function parseArgs(argv: string[]) {
   const positional: string[] = [];
